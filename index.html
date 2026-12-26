@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>La Parisienne Boulangerie &amp; Pâtisserie · Campo Grande</title>
+<meta name="description" content="Boulangerie e pâtisserie em Campo Grande. Veja a casa e peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#14110f;--ouro:#c9a14a;--ouro2:#8a6a22;--turq:#2f8f99;--turq2:#1f6f78;--marfim:#f4efe7;--bordo:#8a3b2e;--tinta:#241d18;--p:clamp(20px,5vw,56px)}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font-family:'Instrument Sans',system-ui,sans-serif;background:var(--marfim);color:var(--tinta);line-height:1.55;font-size:17px}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Gilda Display',serif;font-weight:400;line-height:1.1}
+a{color:inherit}
+.w{max-width:1160px;margin:0 auto;padding:0 var(--p)}
+section{padding:72px 0}
+.rot{font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 26px;background:var(--ouro);color:var(--noite);font-weight:600;text-decoration:none;border-radius:2px;border:2px solid var(--ouro)}
+.bt.v{background:transparent;color:var(--marfim);border-color:var(--marfim)}
+/* barra */
+.bar{position:sticky;top:0;z-index:20;background:var(--noite);color:var(--marfim);border-bottom:1px solid var(--ouro2)}
+.bar .w{display:flex;align-items:center;justify-content:space-between;min-height:56px;gap:12px}
+.bar b{font-family:'Gilda Display',serif;font-weight:400;letter-spacing:.14em;font-size:.95rem;color:var(--ouro)}
+.bar a.bt{min-height:40px;padding:6px 16px;font-size:.9rem}
+/* topo */
+.topo{background:var(--noite);color:var(--marfim);padding:0}
+.topo .foto{position:relative}
+.topo .foto img{width:100%;aspect-ratio:4/3.1;object-fit:cover}
+.topo .tx{padding:36px var(--p) 56px;max-width:1160px;margin:0 auto}
+.topo .rot{color:var(--ouro)}
+.topo h1{font-size:clamp(2.4rem,9.5vw,4.6rem);margin:14px 0 18px}
+.topo h1 em{font-style:normal;color:var(--ouro)}
+.topo p{max-width:30em;color:#e4dccd;margin-bottom:26px}
+.topo .bts{display:flex;gap:12px;flex-wrap:wrap}
+.festao{height:18px;background:repeating-linear-gradient(90deg,var(--turq) 0 22px,var(--noite) 22px 28px,var(--ouro) 28px 50px,var(--noite) 50px 56px)}
+@media(min-width:860px){.topo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);min-height:620px}.topo .foto{order:2}.topo .foto img{height:100%;aspect-ratio:auto;position:absolute;inset:0}.topo .tx{order:1;padding:80px var(--p);align-self:center;margin:0 0 0 auto;max-width:600px}}
+/* faixa */
+.faixa{background:var(--ouro);color:var(--noite);padding:26px 0}
+.faixa .w{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:center;align-items:baseline;text-align:center}
+.faixa strong{font-family:'Gilda Display',serif;font-weight:400;font-size:2.4rem}
+/* vitrine */
+.vit h2,.gal h2,.casa h2,.ped h2,.duv h2,.hor h2,.dep h2{font-size:clamp(2rem,7vw,3.2rem);margin:10px 0 14px}
+.vit .rot{color:var(--turq2)}.vit .lead{max-width:34em;margin-bottom:36px}
+.grade{display:grid;grid-template-columns:minmax(0,1fr);gap:34px}
+.card{background:#fff;border-bottom:6px solid var(--turq);box-shadow:8px 8px 0 var(--turq);min-width:0}
+.card .pic img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.ct{padding:22px 22px 26px}
+.ct .n{font-family:'Gilda Display',serif;color:var(--bordo);font-size:1rem;letter-spacing:.1em}
+.ct h3{font-size:1.7rem;margin:6px 0 8px}.ct p{margin-bottom:18px}
+@media(min-width:760px){.grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:44px}.card:last-child:nth-child(odd){grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr}.card:last-child .pic img{height:100%;aspect-ratio:auto}}
+/* casa */
+.casa{background:var(--turq2);color:#fff;padding:0}
+.casa .cf img{width:100%;aspect-ratio:4/3.2;object-fit:cover}
+.casa .tx{padding:56px var(--p) 64px;max-width:1160px;margin:0 auto}
+.casa .rot{color:#f3d58c}
+.casa p{max-width:34em;margin-bottom:14px}
+.casa .end{margin-top:20px;border-top:1px solid #ffffff55;padding-top:18px;font-weight:500}
+@media(min-width:860px){.casa{display:grid;grid-template-columns:1.15fr 1fr}.casa .cf,.casa .cf .pic,.casa .cf img{height:100%}.casa .cf img{aspect-ratio:auto}.casa .tx{align-self:center;padding:60px var(--p)}}
+/* frase */
+.frase{background:var(--noite);color:var(--marfim);text-align:center;padding:84px 0}
+.frase p{font-family:'Gilda Display',serif;font-size:clamp(1.8rem,7vw,3.1rem);line-height:1.2;max-width:18em;margin:0 auto}
+.frase .rot{color:var(--ouro);margin-bottom:22px;display:block}
+/* galeria */
+.gal .rot{color:var(--bordo)}
+.gg{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:28px}
+.gg figure{min-width:0;border:8px solid #fff;box-shadow:0 0 0 1px #d9ccb6}
+.gg img{width:100%;aspect-ratio:4/3.6;object-fit:cover}
+.gg figcaption{padding:10px 4px 2px;font-size:.92rem;background:#fff;color:#5a4a3a}
+@media(min-width:760px){.gg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* depoimentos */
+.dep{background:#fff;border-top:1px solid #e3d8c6}
+.dep .rot{color:var(--turq2)}
+.dd{display:grid;gap:22px;margin-top:26px;grid-template-columns:minmax(0,1fr)}
+.dd blockquote{background:var(--marfim);padding:28px;border-left:6px solid var(--ouro)}
+.dd q{display:block;font-family:'Gilda Display',serif;font-size:1.35rem;line-height:1.35;quotes:"“" "”";margin-bottom:14px}
+.dd cite{font-style:normal;font-size:.9rem;color:#5a4a3a}
+@media(min-width:760px){.dd{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+.ped{background:var(--noite);color:var(--marfim)}
+.ped .rot{color:var(--ouro)}.ped p.l{max-width:34em;margin-bottom:26px;color:#e4dccd}
+.ped form{background:#1f1914;border:1px solid var(--ouro2);padding:26px;max-width:720px}
+.ped fieldset{border:0;padding:0;margin:0 0 18px;min-width:0}
+.ped legend{font-family:'Gilda Display',serif;font-size:1.4rem;margin-bottom:14px;color:var(--ouro)}
+.ped fieldset{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ped legend{grid-column:1/-1}
+.ped label{border:1px solid #6b5a3a;padding:10px 12px;display:flex;align-items:center;font-weight:500;color:var(--marfim);background:transparent}
+.ped label:has(input[type=checkbox]:checked){background:var(--ouro);color:var(--noite);border-color:var(--ouro)}
+.ped label:has(:focus-visible){outline:3px solid var(--turq);outline-offset:2px}
+.ped label.det{display:block;border:0;padding:0;min-height:0;margin-bottom:8px;color:var(--marfim)}
+.ped input[type=text]{background:#fff;color:var(--noite);border:0;padding:10px 12px;margin-bottom:16px;border-radius:2px}
+.ped [data-msg]{background:#0e0b09;border-left:4px solid var(--turq);padding:12px 14px;margin-bottom:18px;font-size:.95rem;color:#e4dccd}
+/* dúvidas */
+.duv .rot{color:var(--turq2)}
+.duv details{border-bottom:1px solid #cdbfa8;max-width:760px}
+.duv summary{font-family:'Gilda Display',serif;font-size:1.3rem;padding:14px 0}
+.duv details p{padding:0 0 18px;max-width:34em}
+/* horário */
+.hor{background:var(--turq2);color:#fff;padding-bottom:110px}
+.hor .rot{color:#f3d58c}
+.hor ul{list-style:none;padding:0;max-width:520px;margin:22px 0 28px}
+.hor li{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid #ffffff44}
+.hor li.hoje{font-weight:600}
+.hor address{font-style:normal;margin-bottom:24px}
+.hor .bt.v{border-color:#fff;color:#fff}
+.hor .links{display:flex;gap:12px;flex-wrap:wrap}
+footer{background:var(--noite);color:#b8ad9a;padding:28px 0 100px;font-size:.88rem;text-align:center}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;transform:translateY(170%);transition:transform .35s cubic-bezier(.23,1,.32,1);display:flex;justify-content:center}
+.fixo.on{transform:none}.fixo .bt{width:100%;box-shadow:0 6px 18px #0006}
+@media(min-width:860px){.fixo{left:auto;width:260px}}
+</style></head><body>
+<header class="bar"><div class="w"><b>LA PARISIENNE</b><a data-btn class="bt" href="https://wa.me/5567998311921?text=Oi%2C%20La%20Parisienne%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></div></header>
+<main>
+<section class="topo" style="padding:0">
+<div class="foto"><img src="img/figo-topo.jpg" alt="Torrada com figo e presunto cru no prato da casa" width="1200" height="676" fetchpriority="high"></div>
+<div class="tx"><span class="rot" data-abre="0">Boulangerie · Pâtisserie · Campo Grande</span>
+<h1 data-abre="1">Pão, café e doce <em>à francesa</em></h1>
+<p data-abre="2">Torrada com figo, cappuccino com arte, croissant e choux. Veja o que a casa serve e peça pelo WhatsApp.</p>
+<div class="bts" data-abre="3" data-cta-topo><a data-btn class="bt" href="https://wa.me/5567998311921?text=Oi%2C%20La%20Parisienne%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="bt v" href="#vitrine">Ver a vitrine</a></div></div>
+</section>
+<div class="festao" aria-hidden="true"></div>
+<div class="faixa"><div class="w"><strong>4,6</strong><span>nota no Google · mais de 1.500 avaliações</span></div></div>
+
+<section class="vit" id="vitrine"><div class="w"><span class="rot">A vitrine</span><h2>O que sai da cozinha</h2><p class="lead">Cinco itens da casa. Toque em pedir e a mensagem já vai pronta para o WhatsApp.</p>
+<div class="grade">
+<article class="card" data-entra="foto"><div class="pic"><img src="img/figo.jpg" alt="Torrada com figo e presunto" loading="lazy"></div><div class="ct"><span class="n">01</span><h3>Torrada com figo e presunto</h3><p>Pão torrado com presunto cru, figos frescos e folhas por cima.</p><a data-btn class="bt" href="https://wa.me/5567998311921?text=Oi%2C%20La%20Parisienne%21%20Vim%20pelo%20site.%20Quero%20a%20torrada%20com%20figo%20e%20presunto.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/cappuccino.jpg" alt="Cappuccino com arte" loading="lazy"></div><div class="ct"><span class="n">02</span><h3>Cappuccino com arte</h3><p>Servido na xícara de louça da casa, com a arte feita na espuma.</p><a data-btn class="bt" href="https://wa.me/5567998311921?text=Oi%2C%20La%20Parisienne%21%20Vim%20pelo%20site.%20Quero%20um%20cappuccino.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/croissant.jpg" alt="Croissant" loading="lazy"></div><div class="ct"><span class="n">03</span><h3>Croissant</h3><p>Folhado dourado, servido ao lado do café.</p><a data-btn class="bt" href="https://wa.me/5567998311921?text=Oi%2C%20La%20Parisienne%21%20Vim%20pelo%20site.%20Quero%20um%20croissant.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/choux.jpg" alt="Choux com creme" loading="lazy"></div><div class="ct"><span class="n">04</span><h3>Choux com creme</h3><p>Massa crocante por fora, creme por cima, na tábua dourada.</p><a data-btn class="bt" href="https://wa.me/5567998311921?text=Oi%2C%20La%20Parisienne%21%20Vim%20pelo%20site.%20Quero%20o%20choux%20com%20creme.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+<article class="card" data-entra="foto"><div class="pic"><img src="img/sanduiche.jpg" alt="Sanduíche prensado" loading="lazy"></div><div class="ct"><span class="n">05</span><h3>Sanduíche prensado</h3><p>Pão prensado e cortado ao meio, servido com cappuccino.</p><a data-btn class="bt" href="https://wa.me/5567998311921?text=Oi%2C%20La%20Parisienne%21%20Vim%20pelo%20site.%20Quero%20o%20sandu%C3%ADche%20prensado.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article>
+</div></div></section>
+
+<section class="casa"><div class="cf" data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da La Parisienne com letreiro Boulangerie e Pâtisserie e mesas na calçada" loading="lazy"></div></div>
+<div class="tx"><span class="rot">A casa</span><h2 style="font-size:clamp(2rem,7vw,3.2rem);margin:10px 0 18px">Mesas na calçada, café na xícara de louça</h2>
+<p>A La Parisienne é boulangerie e pâtisserie: pães, doces e café, com mesas do lado de fora, sob as árvores.</p>
+<p>Dá para ir à mesa ou pedir pelo WhatsApp.</p>
+<p class="end">R. Rio Grande do Sul, 1191 · Jardim dos Estados<br>Campo Grande – MS</p></div></section>
+
+<section class="frase"><div class="w"><span class="rot">La Parisienne</span><p data-palavras>Boulangerie e pâtisserie no Jardim dos Estados, com café, doce e mesa na calçada.</p></div></section>
+
+<section class="gal"><div class="w"><span class="rot">Detalhes</span><h2>Mais de perto</h2><p>Alguns detalhes da mesa.</p>
+<div class="gg">
+<figure data-entra="foto"><div class="pic"><img src="img/g-choux.jpg" alt="Choux com creme por cima, de perto" loading="lazy"></div><figcaption>O creme do choux</figcaption></figure>
+<figure data-entra="foto"><div class="pic"><img src="img/g-latte.jpg" alt="Arte na espuma de um cappuccino, vista de cima" loading="lazy"></div><figcaption>A arte na espuma</figcaption></figure>
+<figure data-entra="foto"><div class="pic"><img src="img/g-sacola.jpg" alt="Sacola de papel kraft da casa ao lado do prato" loading="lazy"></div><figcaption>A sacola de papel da casa</figcaption></figure>
+<figure data-entra="foto"><div class="pic"><img src="img/g-pires.jpg" alt="Pires de louça com filete bordô e colher" loading="lazy"></div><figcaption>A louça com filete bordô</figcaption></figure>
+</div></div></section>
+
+<section class="ped" id="pedido"><div class="w"><span class="rot">Monte o pedido</span><h2>Escolha e envie</h2><p class="l">Marque o que quer. A mensagem se escreve sozinha e abre no WhatsApp da casa.</p>
+<form data-pedido="5567998311921" data-oi="Oi, La Parisienne! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="a torrada com figo e presunto" checked>Torrada com figo</label>
+<label><input type="checkbox" value="um cappuccino">Cappuccino</label>
+<label><input type="checkbox" value="um croissant">Croissant</label>
+<label><input type="checkbox" value="o choux com creme">Choux</label>
+<label><input type="checkbox" value="o sanduíche prensado">Sanduíche</label></fieldset>
+<label class="det" for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, La Parisienne! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="bt" href="https://wa.me/5567998311921?text=Oi%2C%20La%20Parisienne%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+
+<section class="dep"><div class="w"><span class="rot">No Google</span><h2>Quem deu 5 estrelas</h2>
+<div class="dd">
+<blockquote><q>Comida maravillosa, atendimento maravilloso! Lugar aconchegante e muito bonito.</q><cite>Suellen L. · no Google</cite></blockquote>
+<blockquote><q>um dos meus locais favoritos na cidade para tomar café da manhã - a principal dica é chegar cedo no final de semana porque lota rápido!</q><cite>Fernanda A. · no Google</cite></blockquote>
+</div></div></section>
+
+<section class="duv"><div class="w"><span class="rot">Dúvidas</span><h2>Antes de pedir</h2>
+<details><summary>Como faço o pedido?</summary><p>Monte o pedido aqui no site ou toque em pedir em qualquer item. A mensagem abre pronta no WhatsApp.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp. O valor de cada item é confirmado na conversa.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que horas abrem?</summary><p>De terça a sábado, das 8h às 19h. Domingo, das 8h às 12h30. Segunda a casa fecha.</p></details>
+<details><summary>Dá para ir até aí?</summary><p>Dá. A casa fica na R. Rio Grande do Sul, 1191, no Jardim dos Estados, em Campo Grande.</p></details>
+<details><summary>Qual o WhatsApp?</summary><p>(67) 99831-1921.</p></details>
+</div></section>
+
+<section class="hor" id="horario"><div class="w"><span class="rot">Horário e endereço</span><h2>Venha tomar um café</h2>
+<ul><li><span>Segunda</span><span>Fechado</span></li><li><span>Terça a sábado</span><span>8h às 19h</span></li><li><span>Domingo</span><span>8h às 12h30</span></li></ul>
+<address>R. Rio Grande do Sul, 1191<br>Jardim dos Estados · Campo Grande – MS</address>
+<div class="links"><a data-btn class="bt" href="https://wa.me/5567998311921?text=Oi%2C%20La%20Parisienne%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="bt v" href="https://maps.google.com/?cid=9929178156017186130" target="_blank" rel="noopener">Abrir no mapa</a></div></div></section>
+</main>
+<footer><div class="w">La Parisienne Boulangerie &amp; Pâtisserie · Campo Grande – MS</div></footer>
+<div class="fixo" id="fixo"><a data-btn class="bt" href="https://wa.me/5567998311921?text=Oi%2C%20La%20Parisienne%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fixo');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
